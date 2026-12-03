@@ -16,3 +16,8 @@
 ## Kalite kuralı (kullanıcı, 3 Aralık 14:47)
 - "Bunu biliyor muydun?" / "Şunu yaparsan ne olur?" kalıpları sadece ÖRNEKTİ. Bunları sabit etiket ya da başlık olarak basma; her kanca konuya özel, doğal yazılır.
 - Yarım yamalak iş yok: güçlü bir an/konu yoksa o saati boş bırak, zayıf içerik paylaşma.
+
+## X (Twitter) kaynaklı Reels (3 Aralık)
+- Kick zayıf kalırsa: kullanıcının Chrome'unda X araması (ör. `GTA 6 NPC filter:videos min_faves:300 since:<tarih>`), tweet linkleri JS ile toplanır; video bulutta `yt-dlp "https://x.com/<kullanıcı>/status/<id>"` ile iner (çalışıyor). TikTok araması CAPTCHA'ya takılıyor (CAPTCHA çözülmez); TikTok tek video linki yt-dlp ile iner.
+- Kullanıcının istediği tür: NPC'lerle garip/şaşırtıcı etkileşimler, rastgele olaylar.
+- Başka içerik üreticisinin seslendirmesi varsa ses KULLANILMAZ: oyun görüntüsü kırpılır, Türkçe hikâye altyazısı üstte, ses sessiz (ornek_reel_x_altyazili.py). Krediyi orijinal paylaşana ver.
