@@ -112,7 +112,7 @@ def text_block(d, y, label, title, body=None, steps=None, title_size=80, body_si
         for i, s in enumerate(steps):
             num = s[0] if isinstance(s, tuple) else str(i + 1)
             txt = s[1] if isinstance(s, tuple) else s
-            d.text((64, y - 6), num, font=SER(44), fill=ORANGE)
+            d.text((64, y - 2), num, font=BOLD(40), fill=ORANGE)
             lines = wrap(d, txt, MED(body_size), 880)
             for ln in lines:
                 d.text((122, y), ln, font=MED(body_size), fill=CREAM)
@@ -182,7 +182,7 @@ def map_slide(mapimg, tag, title, steps, marks=(), fx=0.5, fy=0.5, map_h=760, bo
             d.text((64, y), ln, font=MED(32), fill=CREAM)
             y += 44
     for i, s in enumerate(steps):
-        d.text((64, y - 6), str(i + 1), font=SER(40), fill=ORANGE)
+        d.text((64, y - 2), str(i + 1), font=BOLD(38), fill=ORANGE)
         for ln in wrap(d, s, MED(32), 880):
             d.text((122, y), ln, font=MED(32), fill=CREAM)
             y += 42
