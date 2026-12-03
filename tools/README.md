@@ -5,3 +5,10 @@
 - `ornek_reel_thrax.py`: HD görsellerden 1080x1920, ~20 sn Reels (her sahne 2,6–3,2 sn, hafif zoom, sert kesme, sessiz ses izi). Çıktı: reel.mp4 + cover.jpg.
 - Kullanım: `sys.path.insert(0, '<depo>/tools')` ve `from lib5 import *`. Örneklerdeki /home/claude/... yollarını kendi indirdiğin görsellere göre değiştir.
 - Görselleri shell'den curl ile rehber sitelerinin orijinal boyutlarından indir (PC Gamer futurecdn orijinali, FinalBoss webp 1920, Console Pulse uploads/). YouTube shell'den bot korumasına takılıyor; çerez kullanma.
+
+## Kesit Reels (oynanış, yayıncı görüntüsü)
+- Kaynak: Kick. GTA 6 klipleri: `https://kick.com/api/v2/categories/grand-theft-auto-vi/clips?sort=view&time=day|week` (tarayıcı User-Agent ile curl). Kanal klipleri: `https://kick.com/api/v2/channels/<kanal>/clips?sort=view&time=month`. VOD listesi: `https://kick.com/api/v2/channels/<kanal>/videos`. İndirme: `yt-dlp "https://kick.com/<kanal>/clips/<clip_id>"` (bulutta çalışıyor).
+- Türk yayıncılar (Türkçe ses): hype, ssparkon, candystack, jahrein vb. Kategori etiketi yanlış olabilir (hype'ın GTA klipleri "Knight Online" görünüyor) → başlığa ve karelere bak.
+- ÖNCE KARELERE BAK: Kick'teki en çok izlenen GTA 6 kliplerinin çoğu çıplaklık/cinsellik içeriyor. Bunlar ve final spoiler'ları ASLA kullanılmaz.
+- Kurgu: `ornek_kesit_reel_kick.py` (yüz kamerası üstte, oyun altta, Whisper ile Türkçe kelime kelime altyazı, ilk 2,8 sn "ŞUNU YAPARSAN NE OLUR?" kancası, son 5 sn yorum sorusu, üstte "Görüntü: kick.com/<kanal>" kredisi, -14 LUFS). faster-whisper: `pip install faster-whisper --break-system-packages`; ses dosyasını numpy dizisi olarak ver (av sürümü dosya yolunu kabul etmiyor). Whisper hatalarını düzelt ("Ginti altı" = GTA 6).
+- Açıklamada yayıncıya kredi ver. Yayıncı itiraz ederse aynı gün kaldırılır.
