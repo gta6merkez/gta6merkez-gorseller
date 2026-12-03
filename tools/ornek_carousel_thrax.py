@@ -6,7 +6,7 @@ L=lambda p: Image.open(I+p).convert('RGB')
 TAG='BEDAVA · REHBER'
 hero=L('pcg_3DrBjzAVG2ardmUJ5SjaQn.jpg')
 # 1 kapak
-s=photo_slide(hero,TAG,'BUNU BİLİYOR MUYDUN?','En hızlı araba bir garajda bedava',
+s=photo_slide(hero,TAG,'GİZLİ GARAJ · STARFISH ISLAND','En hızlı araba bir garajda bedava',
   body='Gerçeği 5 milyon euroluk Bugatti Divo. Takip cihazı yok, para ödemiyorsun.',fy=0.55,img_h=800,title_size=84)
 s.save(O+'s01.jpg',quality=92)
 # 2 oyun vs gerçek
@@ -61,7 +61,7 @@ s=photo_slide(pk,TAG,'YOL 2 · 2. BÖLÜMDE ERKEN','Kamyonetle garaja sız',step
 s.save(O+'s06.jpg',quality=92)
 # 7 bedava kayıt + rakamlar
 reg=L('gta-6-thrax-moses-free-registration.webp')
-s=photo_slide(reg,TAG,'ŞUNU YAPARSAN NE OLUR?',"Moses'a götürürsen kayıt BEDAVA",fx=0.62,fy=0.5,img_h=700,title_size=70)
+s=photo_slide(reg,TAG,'KAYIT ÜCRETİ',"Moses'a götürürsen kayıt BEDAVA",fx=0.62,fy=0.5,img_h=700,title_size=70)
 d=ImageDraw.Draw(s); y=1060
 for big,t in (('0 $','Moses\'ın ilk bedava kaydını bu arabaya sakla'),('70 bin $','normal kayıt ücreti, Pay \'n\' Spray'),('9,2','hız puanı: oyundaki en hızlı araba')):
     d.text((64,y),big,font=SER(46),fill=ORANGE); x=64+d.textlength(big,font=SER(46))+22

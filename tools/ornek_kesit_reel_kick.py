@@ -34,7 +34,6 @@ for ch in chunks:
     s=ch[0][0]; e=max(ch[-1][1],s+0.4)
     txt=' '.join(w[2] for w in ch).upper()
     ass.append(f"Dialogue: 0,{ts(s)},{ts(e)},Sub,,0,0,0,,{{\\pos(540,700)}}{txt}")
-ass.append(f"Dialogue: 1,{ts(0)},{ts(2.8)},Lab,,0,0,0,,ŞUNU YAPARSAN NE OLUR?")
 ass.append(f"Dialogue: 1,{ts(0)},{ts(2.8)},Hook,,0,0,0,,Polisten suya atlayıp\\Nkaçarsan ne olur?")
 ass.append(f"Dialogue: 1,{ts(total-5.5)},{ts(total)},End,,0,0,0,,Sen olsan nasıl kaçardın?\\NYorumlara yaz")
 ass.append(f"Dialogue: 2,{ts(0)},{ts(total)},Credit,,0,0,0,,● GTA 6 MERKEZ   ·   Görüntü: kick.com/hype")
