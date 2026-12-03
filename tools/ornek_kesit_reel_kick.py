@@ -45,5 +45,5 @@ fc=(f"[0:v]select='{sel}',setpts=N/FRAME_RATE/TB,split=2[a][b];"
     f"[b]crop=889:1080:515:0,scale=1080:1312[game];"
     f"[cam][game]vstack=inputs=2,setsar=1,format=yuv420p,subtitles=reel1.ass:fontsdir=/home/claude/fonts[v];"
     f"[0:a]aselect='{sel}',asetpts=N/SR/TB,loudnorm=I=-14:TP=-1.5[au]")
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i',SRC,'-filter_complex',fc,'-map','[v]','-map','[au]','-r','30','-c:v','libx264','-preset','veryfast','-crf','19','-maxrate','10M','-bufsize','20M','-c:a','aac','-b:a','160k','-movflags','+faststart','reel1.mp4'],check=True)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',SRC,'-filter_complex',fc,'-map','[v]','-map','[au]','-r','30','-c:v','libx264','-preset','veryfast','-b:v','3500k','-maxrate','4500k','-bufsize','9000k','-c:a','aac','-b:a','160k','-movflags','+faststart','reel1.mp4'],check=True)
 print(total,len(chunks))
